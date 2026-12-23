@@ -87,4 +87,4 @@ O app não é direcionado a menores de 13 anos.
 Baixe somente conteúdo que seja seu ou que você tenha permissão para baixar.
 
 ## Alterações
-Esta política pode ser atualizada.  A nova versão será publicada nesta página.
+Esta política pode ser atualizada. A nova versão será publicada nesta página.
